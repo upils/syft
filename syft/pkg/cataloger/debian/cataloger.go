@@ -23,3 +23,9 @@ func NewArchiveCataloger() pkg.Cataloger {
 	return generic.NewCataloger("deb-archive-cataloger").
 		WithParserByGlobs(parseDebArchive, "**/*.deb")
 }
+
+// NewChiselManifestCataloger returns a new cataloger capable of parsing Chisel manifest.wall files.
+func NewChiselManifestCataloger() pkg.Cataloger {
+	return generic.NewCataloger("chisel-manifest-cataloger").
+		WithParserByGlobs(parseChiselManifest, "**/manifest.wall")
+}

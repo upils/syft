@@ -9,7 +9,7 @@ import (
 const (
 	// this is the number of packages that should be found in the image-pkg-coverage fixture image
 	// when analyzed with the squashed scope.
-	coverageImageSquashedPackageCount = 42
+	coverageImageSquashedPackageCount = 44
 )
 
 func TestPackagesCmdFlags(t *testing.T) {
@@ -78,7 +78,8 @@ func TestPackagesCmdFlags(t *testing.T) {
 				"--source-name", "custom-name",
 				"--source-version", "custom-version",
 				"--source-supplier", "custom-supplier",
-				"-o", "json", coverageImage},
+				"-o", "json", coverageImage,
+			},
 			assertions: []traitAssertion{
 				assertInOutput("custom-name"),
 				assertInOutput("custom-version"),

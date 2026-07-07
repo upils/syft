@@ -464,9 +464,11 @@ var commonTestCases = []testCase{
 		name:    "find dpkg packages",
 		pkgType: pkg.DebPkg,
 		pkgInfo: map[string]string{
-			"apt":     "1.8.2",
-			"dash":    "0.5.8-2.4",
-			"netbase": "5.4",
+			"apt":        "1.8.2",
+			"dash":       "0.5.8-2.4",
+			"netbase":    "5.4",
+			"base-files": "12.4+nmu1ubuntu2",
+			"libc6":      "2.39-0ubuntu8.4",
 		},
 	},
 	{
